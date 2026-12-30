@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">NOVA</string>
+    <string name="nova_tagline">Your AI, Your Universe.</string>
+    <string name="nova_greeting">Hey! I\'m NOVA. What\'s on your mind today?</string>
+    <string name="nova_creator_credit">Created with ❤️ by Ankit Chauhan</string>
+    <string name="nova_creator_name">Ankit Chauhan</string>
+    <string name="firebase_notice_banner">Preview mode: AI replies are sample placeholders. Live Gemini requires Firebase setup.</string>
+    <string name="firebase_notice_short">Sample response — live Gemini requires Firebase.</string>
+    <string name="input_placeholder">Message NOVA…</string>
+    <string name="new_chat">New Chat</string>
+    <string name="chat_history">Conversations</string>
+    <string name="memories_title">Memory</string>
+    <string name="settings_title">Settings</string>
+    <string name="about_nova">About NOVA</string>
+    <string name="clear_conversation">Clear conversation</string>
+    <string name="clear_all_data">Clear all user data</string>
+    <string name="mic_permission_needed">Microphone permission is needed for voice input.</string>
+    <string name="voice_not_available">Voice recognition is not available on this device.</string>
+    <string name="copied_to_clipboard">Copied to clipboard</string>
+    <string name="stop_generation">Stop</string>
+    <string name="send_message">Send</string>
+    <string name="voice_input">Voice input</string>
+    <string name="speak_response">Read aloud</string>
+    <string name="stop_speaking">Stop speaking</string>
+    <string name="regenerate_response">Regenerate</string>
+    <string name="copy_response">Copy</string>
+    <string name="empty_history_title">No conversations yet</string>
+    <string name="empty_history_subtitle">Start chatting with NOVA and your conversations will stay saved right here on your device.</string>
+    <string name="empty_memory_title">No saved memories yet</string>
+    <string name="empty_memory_subtitle">Save preferences like your name, favorite language, or coding stack so NOVA can personalize replies.</string>
+</resources>

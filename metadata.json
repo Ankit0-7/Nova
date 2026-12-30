@@ -1,0 +1,6 @@
+{
+  "name": "NOVA",
+  "description": "Your AI, Your Universe. Personal Gemini-powered AI assistant created by Ankit Chauhan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
